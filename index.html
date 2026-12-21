@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Higa Model Boarding School</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="top-bar">
+    <div class="container top-bar-inner">
+      <a href="#home" class="crest" data-page="home" aria-label="Home">HMBS</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <!-- RIGHT-SIDE MENU -->
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <aside class="side-menu" id="sideMenu" aria-label="Main menu">
+    <button class="close-menu" id="closeMenu" aria-label="Close menu">✕</button>
+    <h2>Menu</h2>
+
+    <a href="#home" data-page="home">Home</a>
+
+    <!-- ABOUT US -->
+    <div class="menu-group">
+      <button class="menu-parent" id="aboutToggle" type="button" aria-expanded="false">
+        <span>About Us</span><span class="caret">▾</span>
+      </button>
+      <div class="sub-menu" id="aboutSubMenu">
+        <a href="#about-intro" data-page="about-intro">Introduction and Mission</a>
+        <a href="#about-leadership" data-page="about-leadership">Leadership</a>
+        <a href="#about-founder" data-page="about-founder">Founder</a>
+        <a href="#about-faqs" data-page="about-faqs">FAQs</a>
+      </div>
+    </div>
+
+    <!-- BRANCH SCHOOLS (after About Us) -->
+    <a href="#branch-schools" data-page="branch-schools">Branch Schools</a>
+
+    <!-- CAMPUS -->
+    <div class="menu-group">
+      <button class="menu-parent" id="campusToggle" type="button" aria-expanded="false">
+        <span>Campus</span><span class="caret">▾</span>
+      </button>
+      <div class="sub-menu" id="campusSubMenu">
+        <a href="#campus" data-page="campus">Campus</a>
+        <a href="#campus-sustainability" data-page="campus-sustainability">Commitment to Sustainability</a>
+      </div>
+    </div>
+
+    <!-- ACADEMICS -->
+    <div class="menu-group">
+      <button class="menu-parent" id="academicsToggle" type="button" aria-expanded="false">
+        <span>Academics</span><span class="caret">▾</span>
+      </button>
+      <div class="sub-menu" id="academicsSubMenu">
+        <a href="#academics" data-page="academics">Academics</a>
+        <a href="#academics-facility" data-page="academics-facility">Facility</a>
+        <a href="#academics-thinking" data-page="academics-thinking">Thinking at HMBS</a>
+      </div>
+    </div>
+
+    <!-- STUDENT LIFE -->
+    <div class="menu-group">
+      <button class="menu-parent" id="studentLifeToggle" type="button" aria-expanded="false">
+        <span>Student Life</span><span class="caret">▾</span>
+      </button>
+      <div class="sub-menu" id="studentLifeSubMenu">
+        <a href="#student-life-residential" data-page="student-life-residential">Residential Experience</a>
+        <a href="#student-life-clubs" data-page="student-life-clubs">Clubs and Activities</a>
+        <a href="#student-life-service" data-page="student-life-service">Service Learning</a>
+        <a href="#student-life-newspaper" data-page="student-life-newspaper">HMBS Students Newspaper</a>
+        <a href="#student-life-meet" data-page="student-life-meet">Meet the Students</a>
+      </div>
+    </div>
+
+    <a href="#events" data-page="events">Events</a>
+    <a href="#press" data-page="press">Press</a>
+    <a href="#apply" data-page="apply">Apply</a>
+    <a href="#contact" data-page="contact">Contact</a>
+    <a href="#careers" data-page="careers">Careers</a>
+  </aside>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="page active">
+      <div class="slider" data-slider="top">
+        <img id="topSlideImg"
+          src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80"
+          alt="Higa Model Boarding School campus">
+        <button class="slider-arrow prev" type="button" aria-label="Previous photo">‹</button>
+        <button class="slider-arrow next" type="button" aria-label="Next photo">›</button>
+      </div>
+
+      <div class="welcome">
+        <div class="container">
+          <h1>Welcome to Higa Model Boarding School!</h1>
+
+          <p>
+            <strong>Higa Model Boarding School (HMBS)</strong> is
+            <span class="fill-blank">……………</span>
+            <span class="helper">(Write the main “Note” here: what HMBS is, its mission, and who it serves.)</span>
+          </p>
+
+          <p>
+            We provide a <strong>world-class education</strong> that enables our students
+            to <strong>reach their highest potential</strong> as critical thinkers,
+            responsible young leaders, and purposeful, community-minded individuals.
+          </p>
+        </div>
+      </div>
+
+      <section class="apply-banner">
+        <div class="container">
+          <h2>Applications for the upcoming academic year are open now!</h2>
+          <p class="apply-note">
+            Apply note: <span class="fill-blank">……………</span>
+            <span class="helper">(Write the apply note here: dates, requirements, or instructions.)</span>
+          </p>
+          <a class="btn-apply-now" href="#apply" data-page="apply">Apply Now</a>
+        </div>
+      </section>
+
+      <div class="slider" data-slider="bottom">
+        <img id="bottomSlideImg"
+          src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1600&q=80"
+          alt="Higa Model Boarding School students">
+        <button class="slider-arrow prev" type="button" aria-label="Previous photo">‹</button>
+        <button class="slider-arrow next" type="button" aria-label="Next photo">›</button>
+      </div>
+
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">
+          Higa Model Boarding School is a concept website project.
+          It aims to support talented students through quality education and positive change in education more broadly.
+        </p>
+      </footer>
+    </section>
+
+    <!-- ABOUT: INTRODUCTION AND MISSION -->
+    <section id="about-intro" class="page">
+      <div class="inner-banner"><h1>Introduction and Mission</h1></div>
+      <div class="container inner-content">
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=700&q=80" alt="Student working">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="Classroom">
+          <img class="single-left" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80" alt="Students">
+        </div>
+
+        <h3>Higa Model Boarding School is a premier college preparatory boarding school for the country’s most promising and motivated secondary school students, admitted independent of financial circumstances to the extent possible.</h3>
+
+        <p>Our immediate purpose is to provide our students a world-class education that enables them to reach their highest potential as critical thinkers, enterprising young problem-solvers, and purposeful, community-minded individuals.</p>
+        <p>Our broader goal is impact, both by advancing and modeling innovative, student-centered approaches to teaching and learning, and by inculcating among our students a commitment to the service of their various communities—be they local, national, or global—as engaged citizens and effective leaders.</p>
+        <p>HMBS is co-educational and secular and strives to reflect Ethiopia’s rich geographic and cultural diversity. We know that embracing that diversity is critical to Ethiopia’s future.</p>
+        <p>HMBS offers grades 9–12. We select the promising students that make up our community based on a set of factors including middle school grades, performance on our entrance exam, 8th grade national exam results, and our assessments of leadership potential and other skills and talents.</p>
+        <p>Please <a class="inline-link" href="#contact" data-page="contact">contact us</a> with any further questions.</p>
+      </div>
+
+      <div class="apply-banner">
+        <div class="container">
+          <h2>Applications for the upcoming academic year are open now!</h2>
+          <p class="apply-note">Apply note: <span class="fill-blank">……………</span></p>
+          <a class="btn-apply-now" href="#apply" data-page="apply">Apply Now</a>
+        </div>
+      </div>
+
+      <div class="container inner-content">
+        <p style="text-align:center;font-style:italic;margin-top:1.5rem">Click to watch the video below to learn more.</p>
+        <div class="video-box">
+          <div>
+            <div class="play">▶</div>
+            <div>HMBS Campus Video Placeholder</div>
+          </div>
+        </div>
+        <p style="text-align:center">Higa Model Boarding School is a flagship project of the community education initiative, a not-for-profit organization. To learn more, <a class="inline-link" href="#about-founder" data-page="about-founder">click here</a>.</p>
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80" alt="Students">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=80" alt="Students group">
+          <img class="single-left" src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=80" alt="Teacher">
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- ABOUT: LEADERSHIP -->
+    <section id="about-leadership" class="page">
+      <div class="inner-banner"><h1>Leadership</h1></div>
+      <div class="container inner-content">
+        <article class="profile">
+          <img class="profile-photo" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Head of School">
+          <h2>Andrea Spinner</h2>
+          <div class="role">Head of School</div>
+          <p>Andrea has over 20 years of experience in education, having previously served as Head of School at leading academies and schools across Africa, Canada, India, Abu Dhabi, and the United States.</p>
+        </article>
+        <article class="profile">
+          <img class="profile-photo" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="Deputy Head of School">
+          <h2>Tesfaye Kifle</h2>
+          <div class="role">Deputy Head of School</div>
+          <p>Tesfaye has over two decades of experience as a teacher, teaching coach, and administrator in Ethiopia.</p>
+        </article>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- ABOUT: FOUNDER -->
+    <section id="about-founder" class="page">
+      <div class="inner-banner"><h1>Founders</h1></div>
+      <div class="container inner-content">
+        <article class="profile">
+          <img class="profile-photo" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80" alt="Founder">
+          <h2>Rebecca Haile</h2>
+          <div class="role">Executive Director, Education Initiatives</div>
+          <p>Rebecca helps set strategic goals and policies for HMBS and leads fundraising efforts for the school’s financial aid fund.</p>
+        </article>
+        <article class="profile">
+          <img class="profile-photo" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80" alt="Board Chair">
+          <h2>Jean Manas</h2>
+          <div class="role">Board Chair, Education Initiatives</div>
+          <p>Jean is the Board Chair of Education Initiatives and CEO of a strategic advisory and mergers and acquisitions firm based in New York City.</p>
+        </article>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- ABOUT: FAQS -->
+    <section id="about-faqs" class="page">
+      <div class="inner-banner"><h1>Frequently Asked Questions</h1></div>
+      <div class="container inner-content">
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=700&q=80" alt="Campus">
+          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=700&q=80" alt="Students">
+          <img class="single-left" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="Classroom">
+        </div>
+        <div class="faq-item"><h3>When did HMBS open?</h3><p>Higa Model Boarding School welcomed its pioneering group of students and has continued to grow into its seventh year of operations.</p></div>
+        <div class="faq-item"><h3>How many students attend HMBS?</h3><p>Currently, HMBS has enrolled students across multiple grades. At full enrollment, we aim for 100 students in each grade for a total of 400 students.</p></div>
+        <div class="faq-item"><h3>Should I apply to HMBS?</h3><p>We are delighted that you are considering HMBS! HMBS students have a strong academic background in all subjects and a demonstrated commitment to hard work.</p></div>
+        <div class="faq-item"><h3>What are classes like at HMBS?</h3><p>Students study the Ethiopian National Curriculum while integrating concepts from other curricula and real-world problem-solving.</p></div>
+        <div class="faq-item"><h3>Do you use technology in your teaching?</h3><p>Yes. We integrate technology into almost every class, and every classroom is equipped with a screen and whiteboard.</p></div>
+        <div class="faq-item"><h3>Can I visit campus?</h3><p>Yes! Please <a class="inline-link" href="#contact" data-page="contact">contact us</a> to schedule a visit.</p></div>
+        <div class="faq-item"><h3>Who founded HMBS?</h3><p>To learn more about the mission and founding of HMBS, please <a class="inline-link" href="#about-founder" data-page="about-founder">see here</a>.</p></div>
+        <a class="btn-apply-now" href="#apply" data-page="apply" style="margin:2rem auto">Apply Now</a>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- NEW PAGE: BRANCH SCHOOLS -->
+    <section id="branch-schools" class="page">
+      <div class="inner-banner"><h1>Branch Schools</h1></div>
+      <div class="container inner-content">
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=700&q=80" alt="Branch campus">
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=700&q=80" alt="School building">
+          <img class="single-left" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=80" alt="Students">
+        </div>
+
+        <h2>Our Branch Schools</h2>
+        <p>
+          Higa Model Boarding School operates and partners with branch schools to extend
+          quality education, teacher development, and student opportunity across the
+          Kembata-Tembaro Zone and surrounding regions.
+        </p>
+
+        <p>
+          Each branch school follows the HMBS academic standards, student welfare
+          practices, and community engagement model while serving its local district.
+        </p>
+
+        <h2>Branch Locations</h2>
+        <ul>
+          <li><strong>Main Campus:</strong> Durame, Kembata-Tembaro</li>
+          <li><strong>Branch School 1:</strong> Location placeholder</li>
+          <li><strong>Branch School 2:</strong> Location placeholder</li>
+          <li><strong>Partner Schools:</strong> Regional partner school network placeholder</li>
+        </ul>
+
+        <p>
+          For verified information about branch schools, admissions, or partnership
+          enquiries, please <a class="inline-link" href="#contact" data-page="contact">contact the school office</a>.
+        </p>
+
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="Classroom">
+          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=700&q=80" alt="Students">
+          <img class="single-left" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80" alt="Campus life">
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- CAMPUS -->
+    <section id="campus" class="page">
+      <div class="inner-banner"><h1>Higa Model Boarding School Campus</h1></div>
+      <div class="container inner-content">
+        <div class="video-box"><div><div class="play">▶</div><div>Campus Tour Video Placeholder</div></div></div>
+
+        <h2>Campus Location</h2>
+        <p>HMBS’s campus is set in Durame, Kembata-Tembaro, in the center of the country, aligning with our commitment to recruiting a national student body.</p>
+
+        <h2>Outstanding Design</h2>
+        <p>We wanted a world-class educational and residential campus that fit its Ethiopian setting, built with contextually appropriate and environmentally sensitive spaces.</p>
+
+        <h2>World-class Facilities</h2>
+        <ul>
+          <li>Academic Complex with central amphitheater</li>
+          <li>Bright, spacious classrooms with screens and whiteboards</li>
+          <li>Robotics Center and Design Lab</li>
+          <li>Comfortable student dormitories with common rooms</li>
+          <li>Central dining hall and commercial kitchen</li>
+          <li>Gymnasium, football pitch, and track</li>
+          <li>Wellness center with full-time nurse</li>
+          <li>On-campus staff housing</li>
+        </ul>
+
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=700&q=80" alt="Dormitories">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=80" alt="Gym">
+          <img class="single-left" src="https://images.unsplash.com/photo-1459865264687-595d652de67e?auto=format&fit=crop&w=700&q=80" alt="Football pitch">
+        </div>
+
+        <h2>Safety and Security</h2>
+        <p>We have a 24-hour security staff, strong community relationships, our own water well, and backup generator power.</p>
+
+        <h2>Visiting Campus</h2>
+        <p>Please <a class="inline-link" href="#contact" data-page="contact">contact us</a> to schedule a campus visit.</p>
+
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=700&q=80" alt="Campus quad">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=700&q=80" alt="Students">
+          <img class="single-left" src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=700&q=80" alt="Campus building">
+        </div>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- CAMPUS: SUSTAINABILITY -->
+    <section id="campus-sustainability" class="page">
+      <div class="inner-banner"><h1>Commitment to Sustainability</h1></div>
+      <div class="container inner-content">
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=700&q=80" alt="Planting">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=80" alt="Sustainability">
+          <img class="single-left" src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=700&q=80" alt="Smart irrigation">
+        </div>
+        <p>HMBS is committed to both modeling and teaching environmental sustainability through solar panels, U/V filtered water, minimum waste, maximum reuse and recycling, and yearly tree plantings.</p>
+        <p>Our students connect environmental problems with practical solutions, standing for the principle that academic excellence, sustainability, and student leadership go hand in hand.</p>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- ACADEMICS -->
+    <section id="academics" class="page">
+      <div class="inner-banner"><h1>Academics</h1></div>
+      <div class="container inner-content">
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=700&q=80" alt="Lab">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="Classroom">
+          <img class="single-left" src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=700&q=80" alt="Students">
+        </div>
+        <h2>Academics</h2>
+        <p>Our rigorous classes cover the standard Ethiopian National Curriculum and prepare students for outstanding results on national exams and further study worldwide.</p>
+        <p>Because we are a residential school, students go deeper into subjects, receive support outside class times, and learn collaboratively with peers.</p>
+        <h2>Curriculum</h2>
+        <p>We meet and build on Ethiopian National Curriculum standards.</p>
+        <h2>Technology</h2>
+        <p>We are a one-to-one device school with screens, whiteboards, a Design Lab, and Robotics Center.</p>
+        <div class="video-box"><div><div class="play">▶</div><div>Graduation Celebration Video</div></div></div>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- ACADEMICS: FACILITY -->
+    <section id="academics-facility" class="page">
+      <div class="inner-banner"><h1>Facility</h1></div>
+      <div class="container inner-content">
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=80" alt="Faculty">
+          <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=80" alt="Teacher">
+          <img class="single-left" src="https://images.unsplash.com/photo-1544531586-fde5298cdd40?auto=format&fit=crop&w=700&q=80" alt="Speaker">
+        </div>
+        <h2>Faculty and Facilities</h2>
+        <p>HMBS faculty are mission-driven Ethiopian and non-Ethiopian educators who support students as they develop into resilient, independent thinkers and community-minded individuals.</p>
+        <p>All faculty live on campus, have master’s degrees, and average 10 years of teaching experience.</p>
+        <p>Interested teachers can visit our <a class="inline-link" href="#careers" data-page="careers">Careers Page</a>.</p>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- ACADEMICS: THINKING AT HMBS -->
+    <section id="academics-thinking" class="page">
+      <div class="inner-banner"><h1>Thinking at HMBS</h1></div>
+      <div class="container inner-content">
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=700&q=80" alt="Lab">
+          <img src="https://images.unsplash.com/photo-1581092919535-7146ff1a590b?auto=format&fit=crop&w=700&q=80" alt="Robotics">
+          <img class="single-left" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="Electronics">
+        </div>
+        <h2>Design Thinking at HMBS</h2>
+        <p>Design Thinking is a methodology for creative, collaborative, and community-oriented problem solving built into every aspect of our programming.</p>
+        <h2>Design Lab</h2>
+        <p>Our Design Lab is equipped with laser cutters, 3D printers, and tools of every kind. Every HMBS student takes at least one course in the Design Lab.</p>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- STUDENT LIFE: RESIDENTIAL -->
+    <section id="student-life-residential" class="page">
+      <div class="inner-banner"><h1>Residential Experience</h1></div>
+      <div class="container inner-content">
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80" alt="Community">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=80" alt="Students">
+          <img class="single-left" src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80" alt="Friends">
+        </div>
+        <h2>Advantages of a Residential School</h2>
+        <p>Living at school opens up many possibilities for academic and personal growth. Thanks to our residential setting, HMBS students have:</p>
+        <ul>
+          <li>Plentiful time for deep academic pursuits and project-based learning</li>
+          <li>Authentic, lasting relationships with faculty who live on campus</li>
+          <li>Friendships with peers from across Ethiopia</li>
+          <li>Opportunities to build community and respect differences</li>
+          <li>Personal growth, independence, leadership, and responsibility</li>
+        </ul>
+        <p>Our “Gojo” (house) system places students in small groups with faculty advisors for Social Emotional Learning and community support.</p>
+        <div class="video-box"><div><div class="play">▶</div><div>Living at HMBS: Residential Experience Video</div></div></div>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- STUDENT LIFE: CLUBS -->
+    <section id="student-life-clubs" class="page">
+      <div class="inner-banner"><h1>Clubs and Activities</h1></div>
+      <div class="container inner-content">
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=80" alt="Clubs">
+          <img src="https://images.unsplash.com/photo-1526976668912-1a811878dd37?auto=format&fit=crop&w=700&q=80" alt="Sports">
+          <img class="single-left" src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80" alt="Arts">
+        </div>
+        <h2>Clubs and Activities</h2>
+        <p>Student life extends beyond the classroom with Robotics, Debate, Model United Nations, Environmental Club, Student Council, athletics, and arts.</p>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- STUDENT LIFE: SERVICE -->
+    <section id="student-life-service" class="page">
+      <div class="inner-banner"><h1>Service Learning</h1></div>
+      <div class="container inner-content">
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=700&q=80" alt="Service">
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=700&q=80" alt="Community">
+          <img class="single-left" src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=700&q=80" alt="Planting">
+        </div>
+        <h2>Service Learning</h2>
+        <p>Service learning is integral to the HMBS mission. Students engage with local communities, schools, and environmental initiatives to apply their learning meaningfully.</p>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- STUDENT LIFE: NEWSPAPER -->
+    <section id="student-life-newspaper" class="page">
+      <div class="inner-banner"><h1>HMBS Students Newspaper</h1></div>
+      <div class="container inner-content">
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=700&q=80" alt="Newspaper">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80" alt="Writing">
+          <img class="single-left" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80" alt="Students">
+        </div>
+        <h2>HMBS Students Newspaper</h2>
+        <p>Written, edited, and produced by HMBS students, covering campus news, student essays, interviews, science discoveries, and creative writing.</p>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- STUDENT LIFE: MEET -->
+    <section id="student-life-meet" class="page">
+      <div class="inner-banner"><h1>Meet the Students</h1></div>
+      <div class="container inner-content">
+        <div class="collage">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80" alt="Student">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80" alt="Student">
+          <img class="single-left" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=80" alt="Student">
+        </div>
+        <h2>Meet the Students</h2>
+        <p>HMBS students come from across Ethiopia and bring diverse talents, perspectives, and aspirations to our community.</p>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- EVENTS -->
+    <section id="events" class="page">
+      <div class="inner-banner"><h1>Events</h1></div>
+      <div class="container inner-content">
+        <h2>School Calendar and Public Events</h2>
+        <p>Entrance examinations, parent meetings, graduation ceremonies, and campus community events.</p>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- PRESS -->
+    <section id="press" class="page">
+      <div class="inner-banner"><h1>Press</h1></div>
+      <div class="container inner-content">
+        <h2>Media and Public Information</h2>
+        <p>For media enquiries, interviews, and verified information, please contact the school office.</p>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- APPLY -->
+    <section id="apply" class="page">
+      <div class="inner-banner"><h1>Apply</h1></div>
+      <div class="container inner-content">
+        <h2>Admissions</h2>
+        <p>Applications for the upcoming academic year are open now. Prospective students typically enter in Grade 9, with limited spaces in other grades.</p>
+        <a class="btn-apply-now" href="#contact" data-page="contact" style="margin-top:1.5rem">Contact Admissions</a>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="page">
+      <div class="inner-banner"><h1>Contact</h1></div>
+      <div class="container inner-content">
+        <h2>Contact the School Office</h2>
+        <p><strong>Location:</strong> Durame, Kembata-Tembaro, Central Ethiopia Regional State</p>
+        <p><strong>Email:</strong> info@example.org</p>
+        <p><strong>Office Hours:</strong> Monday to Friday, 8:30 AM – 5:00 PM</p>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+    <!-- CAREERS -->
+    <section id="careers" class="page">
+      <div class="inner-banner"><h1>Careers</h1></div>
+      <div class="container inner-content">
+        <h2>Work at HMBS</h2>
+        <p>We welcome applications from dedicated teaching, residential, and administrative professionals who share our mission.</p>
+      </div>
+      <footer class="site-footer">
+        <h3>Higa Model Boarding School</h3>
+        <nav class="footer-links">
+          <a href="#apply" data-page="apply">Apply</a>
+          <a href="#contact" data-page="contact">Contact</a>
+          <a href="#careers" data-page="careers">Careers</a>
+        </nav>
+        <div class="footer-icons" aria-hidden="true">✈</div>
+        <p class="footer-note">Higa Model Boarding School is a project supporting talented Ethiopian students and aims to help ignite positive change in education more broadly.</p>
+      </footer>
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
